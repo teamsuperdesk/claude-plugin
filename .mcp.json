@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "superdesk": {
+      "type": "http",
+      "url": "https://mcp.superdesk.com/mcp"
+    }
+  }
+}
