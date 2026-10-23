@@ -1,7 +1,7 @@
 {
   "name": "superdesk",
   "description": "Set up Superdesk reviews for your Shopify stores and work with your reviews: the Superdesk MCP server plus a setup guide.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "mcpServers": "./.mcp.json",
   "author": {
     "name": "Superdesk",
