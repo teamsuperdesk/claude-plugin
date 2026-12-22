@@ -1,41 +1,79 @@
-# Superdesk for Claude
+<p align="center"><img src="icon.png" width="72" alt="Superdesk"></p>
 
-Set up and run [Superdesk](https://superdesk.com) product reviews for your Shopify stores with
-Claude. This plugin adds the Superdesk MCP server (`https://mcp.superdesk.com/mcp`) and a skill
-that guides Claude through setting up a store.
+<h1 align="center">Superdesk for Claude</h1>
+
+<p align="center">Get more reviews for your Shopify store, and make more of the ones you have.<br>Just say what you want.</p>
+
+<p align="center"><img src="assets/review-email.png" width="680" alt="A chat with Claude. The merchant asks for a nicer review email, and Claude shows the finished email with Save and Send me a test."></p>
+
+## What you can ask
+
+| | Say | What you get |
+|---|---|---|
+| **Set up** | "Why do I get so few reviews?" | The gap that costs you the most, fixed with you |
+| **Emails** | "Make our review email look like us." | A finished email from your own store's look, to save or change |
+| **Inbox** | "Which reviews need an answer?" | A short list with replies in your voice, ready for your yes |
+| **Insights** | "How did reviews go this week?" | One minute to read, with the one thing to do next |
+| **Switch** | "Move my old reviews to Superdesk." | Your file checked, your reviews moved, and the switch finished step by step |
+
+More to try:
+
+- "Send review requests ten days after the order ships."
+- "Write our review email in French, friendly and short."
+- "Approve the pending reviews that look fine."
+- "What do people say about our best seller, and what should I change?"
+- "Find customer quotes for its product page."
 
 ## Install
 
-### Claude Code
+You need [Superdesk Reviews](https://apps.shopify.com/superdesk-com) on your Shopify store, with an
+active plan.
+
+**Claude Code**
 
 ```sh
 claude plugin marketplace add teamsuperdesk/claude-plugin
 claude plugin install superdesk@superdesk
 ```
 
-The first time Claude uses a Superdesk tool, your browser opens Superdesk's Allow screen. Pick
-your stores and what Claude may do. Then ask, for example, "Set up Superdesk reviews for my store."
-The server's `set_up_store` prompt starts the same guided setup.
+Then type `/mcp`, choose Superdesk and sign in. Claude picks the right skill by itself. You can also
+call one: `/superdesk:review-setup`, `/superdesk:review-emails`, `/superdesk:review-inbox`,
+`/superdesk:review-insights` or `/superdesk:review-import`.
 
-### Claude.ai and Claude Desktop
+**Claude on the web, desktop and phone**
 
-Add Superdesk as a custom connector with the URL `https://mcp.superdesk.com/mcp`.
+In Settings, open Connectors, add a custom connector and enter `https://mcp.superdesk.com/mcp`.
 
-### Other agents
+**Other assistants**
 
-Any MCP client can connect to `https://mcp.superdesk.com/mcp` (Streamable HTTP, OAuth). The skill
-in `skills/superdesk-reviews` follows the Agent Skills format.
+Anything that supports remote MCP servers can connect to the same address. The skills in `skills/`
+follow the open [Agent Skills](https://agentskills.io) format.
 
-## What Claude can do
+When you connect, you choose the stores and what Claude may do in each: change settings, read,
+approve, answer or import reviews. Reading the setup is always included. The rest is off until you
+turn it on.
 
-- Read and change the review setup: logo, language, review request emails and workflow, form,
-  widgets, notifications, review reward.
-- Copy a setup from one store to another.
-- Import reviews from Judge.me, Loox, Okendo, Junip, Stamped, Fera or Shopify Product Reviews.
-- Search, approve, reject, feature and reply to reviews.
+## You stay in charge
 
-Every change is shown first and saved only when you agree. Claude can't change your theme, billing
-or anything outside Superdesk, and can't email anyone except you (test emails) and, when you ask, a
-reviewer it replies to. Disconnect any time in Superdesk under Settings, Connected agents.
+- **You see changes first.** Claude shows what it would change and waits for your yes.
+- **Customers hear nothing by surprise.** Review requests start, and a reply is emailed, only when
+  you say so. Test emails go to you alone.
+- **You can go back.** Review emails keep their earlier versions, a rejected review can be approved
+  again, and an import can be undone.
+- **Some things it can't do:** delete a review, change your theme or your billing.
+- **You can stop any time.** In Superdesk, open Settings, then Connected agents, to see every change
+  and disconnect.
 
-Privacy: https://superdesk.com/privacy-policy · Questions: hello@superdesk.com
+## Your data
+
+The plugin is text: instructions for Claude and one address, `https://mcp.superdesk.com/mcp`. It runs
+no code on your computer. Superdesk receives what Claude asks it for, and Claude receives your
+store's setup and reviews, with each reviewer's first name and last initial. Customers' email
+addresses are never sent to Claude, unless they are in a review file you give it yourself.
+
+[Privacy policy](https://superdesk.com/privacy-policy) ·
+[Terms](https://superdesk.com/terms-of-service)
+
+## Help
+
+[Guide](https://superdesk.com/ai-agents) · hello@superdesk.com

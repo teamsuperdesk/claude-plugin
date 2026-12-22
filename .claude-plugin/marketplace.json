@@ -1,10 +1,7 @@
 {
   "$schema": "https://code.claude.com/schemas/marketplace.json",
   "name": "superdesk",
-  "description": "Superdesk for Shopify stores: set up and run product reviews with Claude.",
-  "metadata": {
-    "description": "Superdesk for Shopify stores: set up and run product reviews with Claude."
-  },
+  "description": "Superdesk's plugins for Shopify stores.",
   "owner": {
     "name": "Superdesk",
     "email": "hello@superdesk.com",
@@ -14,7 +11,7 @@
     {
       "name": "superdesk",
       "source": "./",
-      "description": "Set up Superdesk reviews for your Shopify stores and work with your reviews: the Superdesk MCP server plus a setup guide.",
+      "description": "Get more reviews and use them well: set up Superdesk on your Shopify store, design review emails that look like your brand, answer reviews, learn what customers think, and bring reviews from another app.",
       "author": {
         "name": "Superdesk",
         "email": "hello@superdesk.com",
@@ -22,7 +19,16 @@
       },
       "homepage": "https://superdesk.com/ai-agents",
       "license": "MIT",
-      "keywords": ["shopify", "reviews", "product-reviews", "ecommerce", "mcp", "superdesk"]
+      "keywords": [
+        "shopify",
+        "reviews",
+        "product-reviews",
+        "ecommerce",
+        "review-emails",
+        "customer-feedback",
+        "reputation",
+        "superdesk"
+      ]
     }
   ]
 }

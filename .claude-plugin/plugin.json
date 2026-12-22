@@ -1,14 +1,29 @@
 {
   "name": "superdesk",
-  "description": "Set up Superdesk reviews for your Shopify stores and work with your reviews: the Superdesk MCP server plus a setup guide.",
-  "version": "1.1.0",
-  "mcpServers": "./.mcp.json",
+  "displayName": "Superdesk",
+  "version": "2.0.0",
+  "description": "Get more reviews and use them well: set up Superdesk on your Shopify store, design review emails that look like your brand, answer reviews, learn what customers think, and bring reviews from another app.",
   "author": {
     "name": "Superdesk",
     "email": "hello@superdesk.com",
     "url": "https://superdesk.com"
   },
   "homepage": "https://superdesk.com/ai-agents",
+  "repository": "https://github.com/teamsuperdesk/claude-plugin",
   "license": "MIT",
-  "keywords": ["shopify", "reviews", "product-reviews", "ecommerce", "mcp", "superdesk"]
+  "keywords": [
+    "shopify",
+    "reviews",
+    "product-reviews",
+    "ecommerce",
+    "review-emails",
+    "customer-feedback",
+    "reputation",
+    "superdesk"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://superdesk.com/ai-agents",
+  "supportUrl": "https://superdesk.com/ai-agents",
+  "privacyPolicyUrl": "https://superdesk.com/privacy-policy",
+  "termsOfServiceUrl": "https://superdesk.com/terms-of-service"
 }
