@@ -1,7 +1,7 @@
 {
   "name": "superdesk",
   "displayName": "Superdesk",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Get more reviews and use them well: set up Superdesk on your Shopify store, design review emails that look like your brand, answer reviews, learn what customers think, and bring reviews from another app.",
   "author": {
     "name": "Superdesk",
@@ -21,7 +21,7 @@
     "reputation",
     "superdesk"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://superdesk.com/ai-agents",
   "supportUrl": "https://superdesk.com/ai-agents",
   "privacyPolicyUrl": "https://superdesk.com/privacy-policy",

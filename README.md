@@ -1,4 +1,4 @@
-<p align="center"><img src="icon.png" width="72" alt="Superdesk"></p>
+<p align="center"><img src=".claude-plugin/icon.png" width="72" alt="Superdesk"></p>
 
 <h1 align="center">Superdesk for Claude</h1>
 
