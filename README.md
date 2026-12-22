@@ -1,10 +1,6 @@
-<p align="center"><img src=".claude-plugin/icon.png" width="72" alt="Superdesk"></p>
+# Superdesk for Claude
 
-<h1 align="center">Superdesk for Claude</h1>
-
-<p align="center">Get more reviews for your Shopify store, and make more of the ones you have.<br>Just say what you want.</p>
-
-<p align="center"><img src="assets/review-email.png" width="680" alt="A chat with Claude. The merchant asks for a nicer review email, and Claude shows the finished email with Save and Send me a test."></p>
+Get more reviews for your Shopify store, and make more of the ones you have. Just say what you want.
 
 ## What you can ask
 
