@@ -20,30 +20,12 @@ More to try:
 - "What do people say about our best seller, and what should I change?"
 - "Find customer quotes for its product page."
 
-## Install
+## Get started
 
 You need [Superdesk Reviews](https://apps.shopify.com/superdesk-com) on your Shopify store, with an
-active plan.
-
-**Claude Code**
-
-```sh
-claude plugin marketplace add teamsuperdesk/claude-plugin
-claude plugin install superdesk@superdesk
-```
-
-Then type `/mcp`, choose Superdesk and sign in. Claude picks the right skill by itself. You can also
-call one: `/superdesk:review-setup`, `/superdesk:review-emails`, `/superdesk:review-inbox`,
-`/superdesk:review-insights` or `/superdesk:review-import`.
-
-**Claude on the web, desktop and phone**
-
-In Settings, open Connectors, add a custom connector and enter `https://mcp.superdesk.com/mcp`.
-
-**Other assistants**
-
-Anything that supports remote MCP servers can connect to the same address. The skills in `skills/`
-follow the open [Agent Skills](https://agentskills.io) format.
+active plan. Add Superdesk in Claude, sign in with your Superdesk account, and ask for what you want.
+Claude picks the right skill by itself. The [guide](https://superdesk.com/ai-agents) has the steps for
+Claude on the web, desktop and phone, for Claude Code and for other assistants.
 
 When you connect, you choose the stores and what Claude may do in each: change settings, read,
 approve, answer or import reviews. Reading the setup is always included. The rest is off until you
@@ -62,8 +44,8 @@ turn it on.
 
 ## Your data
 
-The plugin is text: instructions for Claude and one address, `https://mcp.superdesk.com/mcp`. It runs
-no code on your computer. Superdesk receives what Claude asks it for, and Claude receives your
+The plugin is text: instructions for Claude, and the address of Superdesk's own service. It runs no
+code on your computer. Superdesk receives what Claude asks it for, and Claude receives your
 store's setup and reviews, with each reviewer's first name and last initial. Customers' email
 addresses are never sent to Claude, unless they are in a review file you give it yourself.
 

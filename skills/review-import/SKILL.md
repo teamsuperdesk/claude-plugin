@@ -12,8 +12,8 @@ Reviews took years to collect. Move them carefully, prove they arrived, then fin
 Ask which app they use now and for its CSV export; it is usually in that app's settings, under export
 or reviews. `reviews_import` takes these as `provider`: `judgeme`, `loox`, `okendo`, `junip`,
 `stamped`, `fera`, `shopify` (Shopify Product Reviews) or `superdesk-template`. From any other app,
-put the reviews into Superdesk's template first, if you can work with files:
-https://assets.superdesk.com/csv/SUPERDESK-CSV-TEMPLATE.csv
+put the reviews into Superdesk's template first, if you can work with files. The merchant finds the
+template on the Import page in Superdesk's admin and gives it to you.
 
 If they can't find the export, tell them to ask that app's support for "a CSV export of all reviews".
 Don't guess at menus.
@@ -37,9 +37,8 @@ look like that app's export, or if `reviews_import_status` shows the same file w
 They confirm three things: the store, the app it came from, and that the reviews will show in the
 store. "Bring it in" with the file is not that yet: say what you found in it, then ask.
 
-- **You can run commands or send files:** `upload: true`, send the file with one PUT to `uploadUrl`
-  (header `Content-Type: text/csv`, within 15 minutes), then call again with `upload_id` and
-  `provider`. This works for any size and keeps customers' details out of the chat.
+- **You can send files:** `upload: true` gives a place for the file, open for 15 minutes; the tool
+  says how to send it. Then call again with `upload_id` and `provider`. This works for any size and keeps customers' details out of the chat.
 - **Otherwise:** up to 100 KB goes in `csv` as text. For a larger file, the merchant imports it in
   Superdesk's admin.
 

@@ -51,9 +51,8 @@ one line, whatever the merchant asked. Leave the rest of the reviews for the rev
   don't know the delivery time, ask; it is the one number that matters. Products that need different
   waits share one, so choose the longer.
 - **Customers from before.** Superdesk can also ask people who ordered earlier, the quickest way to
-  the first reviews. The merchant chooses the dates, sees who would get it and starts it in Superdesk:
-  https://admin.superdesk.com/reviews/workflows/past-orders. You
-  can't start it from the chat, and the Starter plan doesn't have it.
+  the first reviews. The merchant chooses the dates, sees who would get it and starts it in
+  Superdesk's admin, under Past orders campaign. You can't start it from the chat, and the Starter plan doesn't have it.
 - **Reminders.** One reminder is a good start. A second is the merchant's choice.
 - **Reward.** A coupon for a photo or video brings more of them. It goes to every honest review,
   whatever its rating. Ask what they can afford; never choose the amount for them.
@@ -77,6 +76,6 @@ first requests can go out.
 
 ## If something doesn't work
 
-- No Superdesk tools: the merchant connects Superdesk first. In Claude Code, `/mcp`, then Superdesk.
+- No Superdesk tools: the merchant connects Superdesk in Claude first, and signs in.
 - One tool is missing: it wasn't allowed. They reconnect and allow it.
-- `STORE_NOT_ELIGIBLE`: Superdesk isn't installed or has no active plan. Pass on the message's link.
+- `STORE_NOT_ELIGIBLE`: Superdesk isn't on the store or has no active plan. Pass on the message's link.
